@@ -89,7 +89,7 @@ document.getElementById("btn-adicionar").addEventListener("click", async () => {
         return;
     }
 
-    const payload = {
+    const dadosItem = {
         nome,
         preco,
         quantidade,
@@ -99,7 +99,7 @@ document.getElementById("btn-adicionar").addEventListener("click", async () => {
     mensagemElement.textContent = "Salvando item...";
 
     try {
-        const itemCriado = await api.criar(payload);
+        const itemCriado = await api.criar(dadosItem);
         itens = [...itens, new ItemCompra(itemCriado)];
 
         mensagemElement.textContent = "";
