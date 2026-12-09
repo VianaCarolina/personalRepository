@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lista de Compras</title>
   <link rel="stylesheet" href="style.css">
+  <script type="module" src="./main.js"></script>
 </head>
 <body>
   <main class="container">
@@ -19,6 +20,13 @@
         id="nome"
         aria-label="Nome do item"
         placeholder="Nome do item (ex: Arroz)"
+        autocomplete="off"
+      >
+      <input
+        type="text"
+        id="categoria"
+        aria-label="Categoria do item"
+        placeholder="Categoria (opcional, ex: Mercearia)"
         autocomplete="off"
       >
       <input
@@ -60,7 +68,5 @@
       <button type="button" id="btn-limpar" class="btn-secundario">Limpar tudo</button>
     </div>
   </main>
-
-  <script defer src="app.js"></script>
 </body>
 </html>
